@@ -614,6 +614,46 @@
           ]
         ]
       }
+    },
+    {
+      "slug": "ad-close",
+      "name": "AdClose",
+      "ios_bundle": "com.lizefield.AdClose",
+      "inquiry_category": "general",
+      "alias": {
+        "en": "",
+        "ja": ""
+      },
+      "sections": {
+        "en": [
+          [
+            "Safari website access",
+            "AdClose is a Safari extension that helps you close or collapse ads. On sites where you grant access in Safari, the extension temporarily processes the current page URL, page structure and candidate controls on your device to identify ads and provide assistance. AdClose does not keep a browsing history or persist full page URLs or page content. Website access can be changed or revoked in Safari. Websites continue to handle their own network requests."
+          ],
+          [
+            "Local settings and deletion",
+            "AdClose stores your preferences and website hostnames for exclusions, pauses and feature permissions on your device. You can manage those site settings in AdClose and use the app’s reset control to restore defaults. AdClose has no account, analytics SDK or cloud sync and does not automatically send browsing data, settings or diagnostics to the developer."
+          ],
+          [
+            "Optional diagnostic sharing",
+            "Diagnostics can include the active mode, counts, technical categories, limited page structure and rounded layout or scroll measurements. A site origin (scheme, hostname and any explicit port) is included only if you choose to include it. The report excludes full page URLs, page text, images and raw HTML. You can preview the report and choose to share, save or copy it. Copies are handled by the destination you choose."
+          ]
+        ],
+        "ja": [
+          [
+            "SafariでのWebサイトへのアクセス",
+            "AdCloseは、広告を閉じたり折りたたんだりする操作を支援するSafari機能拡張です。Safariでアクセスを許可したサイトでは、広告を判定して操作を支援するため、表示中のページのURL、ページ構造、操作候補を端末内で一時的に処理します。閲覧履歴を記録せず、完全なページURLやページ本文を永続保存しません。サイトへのアクセス権はSafariの設定で変更・取り消しできます。Webサイト自体の通信は各Webサイトが行います。"
+          ],
+          [
+            "端末内の設定と削除",
+            "設定と、除外・一時停止・機能の許可に使うサイトのホスト名を端末内に保存します。サイト別の設定はAdCloseで管理でき、アプリのリセット操作で初期設定に戻せます。AdCloseにアカウント、解析SDK、クラウド同期はなく、閲覧データ、設定、診断情報を開発者に自動送信しません。"
+          ],
+          [
+            "任意の診断共有",
+            "診断には、使用中のモード、件数、技術的な分類、限定的なページ構造、丸めた表示位置やスクロール位置の情報が含まれる場合があります。サイトのオリジン（スキーム、ホスト名、明示されたポート番号）は、含める設定を選んだ場合にだけ追加します。完全なページURL、ページ本文、画像、生のHTMLは含みません。内容を確認したうえで、共有・保存・コピーを選べます。作成されたコピーは、選択した共有先や保存先で取り扱われます。"
+          ]
+        ]
+      }
     }
   ],
   "common": {
@@ -678,5 +718,5 @@
       ]
     ]
   },
-  "updated_date": "2026-11-25"
+  "updated_date": "2026-11-30"
 }

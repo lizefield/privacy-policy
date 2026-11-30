@@ -53,7 +53,7 @@ def providers(lang, app):
  rows=[('https://policies.google.com/privacy','Google '+('Privacy Policy' if lang=='en' else 'プライバシーポリシー')),('https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement','GitHub '+('Privacy Statement' if lang=='en' else 'プライバシーに関する説明'))]
  if app and app['slug']=='voluclip':rows.append(('https://developers.google.com/ar/develop/privacy-requirements','ARCore '+('privacy information' if lang=='en' else 'プライバシー情報')))
  if app and app['slug'] in ['drumstick-id','speech-review']:rows.append(('https://developers.google.com/ml-kit/android-data-disclosure','ML Kit Android '+('data disclosure' if lang=='en' else 'データ開示情報')))
- if app and app['slug'] in ['octerv-setlist','repop-tracker','voluclip','drumstick-id','gear-composer','speech-review','tokihz','nowren','mixunel']:
+ if app and app['slug'] in ['octerv-setlist','repop-tracker','voluclip','drumstick-id','gear-composer','speech-review','tokihz','nowren','mixunel','ad-close']:
   rows.append(('https://www.apple.com/legal/privacy/','Apple '+('Privacy Policy' if lang=='en' else 'プライバシーポリシー')))
  return '<ul>'+''.join('<li>'+external(url,label)+'</li>' for url,label in rows)+'</ul>'
 def render(lang,app=None):
@@ -61,12 +61,12 @@ def render(lang,app=None):
  title=(app['name']+' — '+t['privacy']) if app else t['hub']
  parts=[f'<nav aria-label="{"Page navigation" if lang=="en" else "ページ案内"}"><ul><li>'+link(current,target(lang),t['back'])+'</li><li>'+link(current,target(other,app),t['lang'])+'</li></ul></nav>',f'<h1>{escape(title)} — lizefield</h1>',f'<p class="meta">{escape(t["date"])}: <time datetime="{DATA["updated_date"]}">{DATA["updated_date"]}</time></p>']
  if app:
-  parts+=[f'<p><strong>{escape(app["name"])}</strong><br><span class="meta">{"Developer" if lang=="en" else "開発者"}: lizefield<br>Android: <code>{escape(app["package"])}</code></span></p>']
+  parts+=[f'<p><strong>{escape(app["name"])}</strong><br><span class="meta">{"Developer" if lang=="en" else "開発者"}: lizefield' + (f'<br>Android: <code>{escape(app["package"])}</code>' if app.get('package') else '') + '</span></p>']
   if app.get('ios_bundle'):parts.append('<p class="meta">iOS: <code>'+escape(app['ios_bundle'])+'</code></p>')
   if app['alias'][lang]:parts.append('<p>'+escape(app['alias'][lang])+'</p>')
   parts.append(sections(app['sections'][lang],'app'))
  else:
-  parts.append('<h2>'+escape(t['apps'])+'</h2><ul class="apps">'+''.join('<li>'+link(current,target(lang,a),a['name'])+'<br><code>'+escape(a['package'])+'</code>'+('<br>'+escape(a['alias'][lang]) if a['alias'][lang] else '')+'</li>' for a in DATA['apps'])+'</ul>')
+  parts.append('<h2>'+escape(t['apps'])+'</h2><ul class="apps">'+''.join('<li>'+link(current,target(lang,a),a['name'])+'<br><code>'+escape(a.get('package') or a['ios_bundle'])+'</code>'+('<br>'+escape(a['alias'][lang]) if a['alias'][lang] else '')+'</li>' for a in DATA['apps'])+'</ul>')
   parts.append('<section id="existing-disclosures"><h2>'+escape(t['overview'])+'</h2><p>'+escape(t['overview_body'])+'</p></section>')
  parts.append('<hr><h2>'+escape(t['common'])+'</h2>')
  parts.append(sections(DATA['common'][lang],'common'))

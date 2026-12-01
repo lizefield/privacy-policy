@@ -654,6 +654,47 @@
           ]
         ]
       }
+    },
+    {
+      "slug": "iro-telo",
+      "name": "IroTelo",
+      "package": "com.lizefield.irotelo",
+      "ios_bundle": "com.lizefield.irotelo",
+      "inquiry_category": "general",
+      "alias": {
+        "en": "",
+        "ja": "イロテロ"
+      },
+      "sections": {
+        "en": [
+          [
+            "Camera, photos and videos",
+            "IroTelo analyzes colors and displays color names from the live camera feed or from photos and videos you select through the operating system’s media picker. Live analysis requires camera permission. The app accesses the items you select and leaves the originals intact. Video playback can use the audio already in the selected video. IroTelo does not request microphone access."
+          ],
+          [
+            "On-device processing",
+            "Color analysis runs on your device. IroTelo does not send camera frames, selected photos or videos, or color analysis results to servers. The app does not require an account or use third-party analytics SDKs. If you select a cloud-backed item, the operating system may retrieve it from your media provider."
+          ],
+          [
+            "Storage and deletion",
+            "Display preferences are saved on your device. On iOS, the app may make a temporary copy of a selected video in its own storage and removes temporary copies when they are no longer needed or during startup cleanup. You can remove local app data using the operating system’s app removal or data clearing controls. You can revoke camera access in system settings."
+          ]
+        ],
+        "ja": [
+          [
+            "カメラ・写真・動画",
+            "IroTeloは、ライブカメラ映像や、OSのメディア選択画面で選んだ写真・動画の色を解析し、色名を表示します。ライブ解析にはカメラの許可が必要です。アプリがアクセスするのは選択した項目のみで、原本は書き換えません。動画の再生時には、選んだ動画に含まれる音声を再生することがあります。アプリはマイクの権限を求めません。"
+          ],
+          [
+            "端末内での処理",
+            "色解析は端末内で行います。IroTeloはカメラ映像、選択した写真・動画、色解析結果をサーバーに送信しません。アカウント登録は不要で、外部の分析SDKは使用しません。クラウドに保存された項目を選ぶと、OSがメディア提供元から取得することがあります。"
+          ],
+          [
+            "保存と削除",
+            "表示設定は端末内に保存します。iOS版では、選択した動画をアプリ専用領域に一時コピーすることがあります。一時コピーは不要になった時点や起動時のクリーンアップで削除します。端末内のアプリデータは、OSのアプリ削除やデータ消去の機能で削除できます。カメラの許可はOSの設定から取り消せます。"
+          ]
+        ]
+      }
     }
   ],
   "common": {
@@ -718,5 +759,5 @@
       ]
     ]
   },
-  "updated_date": "2026-11-30"
+  "updated_date": "2026-12-02"
 }

@@ -744,6 +744,55 @@
           ]
         ]
       }
+    },
+    {
+      "slug": "teputepu",
+      "name": "TepuTepu",
+      "package": "com.lizefield.teputepu",
+      "ios_bundle": "com.lizefield.teputepu",
+      "inquiry_category": "general",
+      "alias": {
+        "en": "",
+        "ja": "てぷてぷ"
+      },
+      "sections": {
+        "en": [
+          [
+            "Step counts and permissions",
+            "With your permission, TepuTepu reads step counts from your phone to show daily walking totals and update your character’s progress. On iOS it uses Core Motion (Motion & Fitness). On Android it uses the Recording API on mobile in Google Play services (Physical activity). You can change these permissions in your device settings."
+          ],
+          [
+            "Local storage and reminders",
+            "Daily step totals, walking history, character progress and preferences are stored on your device. TepuTepu does not require an account or automatically send step counts or game progress to lizefield. When you enable walking reminders and allow notifications, the app can check recorded steps in the background and show notifications on your device. You can turn reminders off in the app."
+          ],
+          [
+            "Sharing a room image",
+            "When you choose to share, TepuTepu creates an image of your room that can include the step count and level displayed on screen. The sharing destination you choose through your device’s share menu can receive and keep a copy."
+          ],
+          [
+            "Retention and deletion",
+            "App-managed walking history and game progress remain on the device between sessions and are excluded from automatic operating-system backups. Delete the app on iOS, or clear its storage or uninstall it on Android, to remove local app data. Shared copies and records maintained by platform services are managed separately. For privacy questions, select General / Another app in the inquiry form below and include TepuTepu in your message."
+          ]
+        ],
+        "ja": [
+          [
+            "歩数と権限",
+            "許可を得たうえで、スマートフォン本体の歩数を取得し、日別の歩数表示とキャラクターの育成に使います。iOS版はCore Motion（モーションとフィットネス）、Android版はGoogle Play開発者サービスのRecording API on mobile（身体活動）を使用します。権限は端末の設定で変更できます。"
+          ],
+          [
+            "端末内の保存とリマインダー",
+            "日別歩数、散歩履歴、育成の進捗、設定を端末内に保存します。アカウント登録は不要で、歩数や育成データをlizefieldへ自動送信することはありません。歩行リマインダーを有効にして通知を許可すると、アプリがバックグラウンドで記録済みの歩数を確認し、端末に通知することがあります。リマインダーはアプリの設定でオフにできます。"
+          ],
+          [
+            "ルーム画像の共有",
+            "共有を選ぶと、画面に表示中の歩数やレベルを含む場合があるルーム画像を作成します。端末の共有メニューで選んだ送信先が画像を受け取り、保存することがあります。"
+          ],
+          [
+            "保存期間と削除",
+            "アプリが管理する散歩履歴と育成の進捗は、アプリを終了しても端末内に残り、OSの自動バックアップから除外されます。アプリ内のデータを削除するには、iOSではアプリを削除し、Androidではアプリのストレージを消去するかアンインストールしてください。共有済みのコピーやプラットフォームのサービスが管理する記録は、それぞれの管理方法に従います。プライバシーに関するお問い合わせは、下記フォームで「共通・その他のアプリ」を選び、本文にTepuTepuと記載してください。"
+          ]
+        ]
+      }
     }
   ],
   "common": {

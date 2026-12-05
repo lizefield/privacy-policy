@@ -695,6 +695,55 @@
           ]
         ]
       }
+    },
+    {
+      "slug": "maptend",
+      "name": "MapTend",
+      "package": "com.lizefield.maptend",
+      "ios_bundle": "com.lizefield.maptend",
+      "inquiry_category": "general",
+      "alias": {
+        "en": "Store listing name: MapTend - Game Map Stitcher.",
+        "ja": "ストア掲載名は「MapTend - Game Map Stitcher」です。"
+      },
+      "sections": {
+        "en": [
+          [
+            "Import and on-device processing",
+            "MapTend for iOS, Android and macOS uses the screenshots and screen recordings you select through the operating system to stitch game maps. It processes your selected media, extracted video frames and stitched maps on your device without uploading them to lizefield or other servers. The app leaves the originals intact. If you select a cloud-backed file, your file provider may retrieve it. MapTend requires no account registration and uses no advertising SDK or advertising tracking."
+          ],
+          [
+            "Project storage and deletion",
+            "MapTend keeps imported material and project data, including map edits and progress, in local app storage so you can reopen and continue a project. Deleting a project in the app removes its app-managed project data. Original files and copies already exported or shared are managed separately. The common provisions below explain how operating-system backups and externally held copies are handled."
+          ],
+          [
+            "Export and sharing",
+            "With Pro, you can export a stitched map as a PNG through the operating system. When you save or share a PNG, the operating system passes it to the location, app or recipient you select. Your selected destination may store or process the copy under its own policies."
+          ],
+          [
+            "Pro purchases",
+            "MapTend uses Apple StoreKit on iOS and macOS and Google Play Billing on Android to offer Pro and verify purchase entitlement. Apple or Google processes payment and store transactions under its own privacy policy. MapTend uses purchase status to enable Pro features."
+          ]
+        ],
+        "ja": [
+          [
+            "取り込みと端末内処理",
+            "iOS・Android・macOS版のMapTendは、OSの選択画面で選んだスクリーンショットや画面録画を使ってゲームの地図をつなぎ合わせます。選んだ素材、動画から取り出したフレーム、合成した地図は端末内で処理し、lizefieldや外部のサーバーに送信しません。原本は変更しません。クラウド上のファイルを選んだ場合は、ファイル提供元から取得されることがあります。アカウント登録は不要で、広告SDKや広告目的のトラッキングは使用しません。"
+          ],
+          [
+            "プロジェクトの保存と削除",
+            "プロジェクトを開き直して作業を再開できるよう、取り込んだ素材、地図の編集内容、作業の進行状況などを端末内のアプリ管理領域に保存します。アプリ内でプロジェクトを削除すると、アプリが管理するそのプロジェクトのデータが削除されます。元ファイルや書き出し・共有済みのコピーは個別に管理されます。OSのバックアップや外部にあるコピーの扱いは、下記の共通事項をご確認ください。"
+          ],
+          [
+            "書き出しと共有",
+            "Proでは合成した地図をOS標準の機能でPNGとして書き出せます。保存・共有の操作を行うと、OSは選んだ保存先、アプリ、または相手にPNGを渡します。選んだ共有先が、その提供者のポリシーに基づいてコピーを保存・処理する場合があります。"
+          ],
+          [
+            "Proの購入",
+            "Proの購入や購入権利の確認には、iOS・macOS版ではAppleのStoreKit、Android版ではGoogle Play Billingを使用します。支払いとストアでの取引は、AppleまたはGoogleがそれぞれのプライバシーポリシーに従って処理します。MapTendはPro機能を有効にするために購入状況を利用します。"
+          ]
+        ]
+      }
     }
   ],
   "common": {
@@ -759,5 +808,5 @@
       ]
     ]
   },
-  "updated_date": "2026-12-02"
+  "updated_date": "2026-12-05"
 }

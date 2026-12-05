@@ -658,7 +658,7 @@
     {
       "slug": "iro-telo",
       "name": "IroTelo",
-      "package": "com.lizefield.irotelo",
+      "package": "com.lizefield.irotelo.paid",
       "ios_bundle": "com.lizefield.irotelo",
       "inquiry_category": "general",
       "alias": {

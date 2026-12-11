@@ -59,7 +59,8 @@ def providers(lang, app):
 def render(lang,app=None):
  t=TEXT[lang];current=target(lang,app);other='ja' if lang=='en' else 'en'
  title=(app['name']+' — '+t['privacy']) if app else t['hub']
- parts=[f'<nav aria-label="{"Page navigation" if lang=="en" else "ページ案内"}"><ul><li>'+link(current,target(lang),t['back'])+'</li><li>'+link(current,target(other,app),t['lang'])+'</li></ul></nav>',f'<h1>{escape(title)} — lizefield</h1>',f'<p class="meta">{escape(t["date"])}: <time datetime="{DATA["updated_date"]}">{DATA["updated_date"]}</time></p>']
+ updated_date = (app or {}).get('updated_date', DATA['updated_date'])
+ parts=[f'<nav aria-label="{"Page navigation" if lang=="en" else "ページ案内"}"><ul><li>'+link(current,target(lang),t['back'])+'</li><li>'+link(current,target(other,app),t['lang'])+'</li></ul></nav>',f'<h1>{escape(title)} — lizefield</h1>',f'<p class="meta">{escape(t["date"])}: <time datetime="{updated_date}">{updated_date}</time></p>']
  if app:
   parts+=[f'<p><strong>{escape(app["name"])}</strong><br><span class="meta">{"Developer" if lang=="en" else "開発者"}: lizefield' + (f'<br>Android: <code>{escape(app["package"])}</code>' if app.get('package') else '') + '</span></p>']
   if app.get('ios_bundle'):parts.append('<p class="meta">iOS: <code>'+escape(app['ios_bundle'])+'</code></p>')
@@ -72,7 +73,7 @@ def render(lang,app=None):
  parts.append(sections(DATA['common'][lang],'common'))
  parts.append('<p>'+link(current,contact_target(lang),'PrivacyPolicy inquiry form' if lang=='en' else 'PrivacyPolicyお問い合わせフォーム')+'</p>')
  parts.append('<h2>'+escape(t['links'])+'</h2>'+providers(lang,app))
- parts.append('<footer><hr><h2>'+escape(t['other'])+'</h2><nav><ul>'+''.join('<li>'+link(current,target(lang,a),a['name'])+'</li>' for a in DATA['apps'] if not app or a['slug']!=app['slug'])+'</ul></nav></footer>')
+ parts.append('<footer><hr><h2>'+escape(t['other'])+'</h2><nav><ul>'+''.join('<li>'+link(current,target(lang,a),a['name'])+'</li>' for a in DATA['apps'] if not app or (a['slug'] != app['slug'] and not a.get('hub_only_navigation')))+'</ul></nav></footer>')
  return f'<!DOCTYPE html>\n<html lang="{lang}">\n<head>\n<meta charset="UTF-8">\n<meta name="viewport" content="width=device-width, initial-scale=1">\n<title>{escape(title)} | lizefield</title>\n<style>{CSS}</style>\n</head>\n<body><main>\n'+ '\n'.join(parts)+'\n</main></body>\n</html>\n'
 
 

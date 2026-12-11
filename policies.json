@@ -793,6 +793,56 @@
           ]
         ]
       }
+    },
+    {
+      "slug": "chord-trace",
+      "name": "Chord Trace by Octerv",
+      "package": "com.octerv.chordtrace",
+      "ios_bundle": "com.octerv.chordtrace",
+      "alias": {
+        "en": "In-app name: Chord Trace.",
+        "ja": "アプリ内表示名：Chord Trace。"
+      },
+      "sections": {
+        "en": [
+          [
+            "Microphone and on-device processing",
+            "With your permission, Chord Trace uses the microphone when you start a recording. It analyzes the audio on your device to detect chords. Recording can continue after you switch apps or lock the screen, until you stop it or the session ends. You can revoke microphone access in your device settings."
+          ],
+          [
+            "Storage, retention and deletion",
+            "Recordings, chord progressions and session details such as titles and dates are stored in the app’s private storage. Chord Trace does not upload them to lizefield. Saved sessions stay on your device until you delete them. Delete a session in Chord Trace to remove its recording and chord data. On Android, you can remove local app data by clearing the app’s storage or uninstalling the app."
+          ],
+          [
+            "PDF export and sharing",
+            "When you request a chord chart PDF, the app creates it on your device. The PDF can include the session title and detected chords. When you choose to share or save it, the system share menu lets you select the destination. Copies saved or shared outside Chord Trace are managed separately by you or the recipient. Deleting the original session does not remove those copies."
+          ],
+          [
+            "Contact",
+            "For privacy or deletion questions, email lizefield@gmail.com. If you contact us, we use your email address and message to respond and handle your request."
+          ]
+        ],
+        "ja": [
+          [
+            "マイクの利用と端末内での解析",
+            "マイクの利用を許可したうえで録音を開始すると、Chord Traceがマイクを使用します。音声は端末内で解析し、コードを検出します。ほかのアプリへの切り替え後や画面ロック後も、録音を停止するか、セッションが終了するまで録音が続くことがあります。端末の設定からマイクの許可を取り消せます。"
+          ],
+          [
+            "保存・保存期間・削除",
+            "録音、コード進行、タイトルや日時などのセッション情報は、アプリ専用の保存領域に保存されます。Chord Traceはこれらをlizefieldへ送信しません。保存したセッションは削除するまで端末に残ります。アプリ内でセッションを削除すると、対応する録音とコード情報が削除されます。Androidでは、アプリのストレージを消去するか、アンインストールすると、端末内のアプリデータを削除できます。"
+          ],
+          [
+            "PDF出力と共有",
+            "コード譜のPDFを出力すると、端末内でファイルが作成されます。PDFにはセッション名や検出したコードが含まれる場合があります。共有または保存を選んだときは、OSの共有メニューから送信先や保存先を指定できます。アプリの外に保存・共有したコピーは、利用者や共有先が別途管理します。アプリ内で元のセッションを削除しても、そのコピーは削除されません。"
+          ],
+          [
+            "お問い合わせ",
+            "プライバシーやデータの削除については、lizefield@gmail.comへご連絡ください。お問い合わせ時のメールアドレスと本文は、返信と対応に使用します。"
+          ]
+        ]
+      },
+      "hub_only_navigation": true,
+      "updated_date": "2026-12-11"
     }
   ],
   "common": {

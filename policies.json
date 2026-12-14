@@ -372,6 +372,7 @@
     },
     {
       "slug": "gear-composer",
+      "updated_date": "2026-12-14",
       "name": "GearComposer",
       "package": "com.lizefield.gearcomposer",
       "ios_bundle": "com.lizefield.gearcomposer",
@@ -392,7 +393,7 @@
           ],
           [
             "JSON import, export and clipboard",
-            "Import reads the JSON file you select and saves its contents in the app. Catalog export excludes owned quantities, saved sets and metadata at every level, but still includes catalog names, tags, definitions and item values; review these before sharing. Personal backups retain metadata, ownership and saved sets, and can include information you entered yourself. Purchase entitlement records are not included in either export. Sample JSON contains fictional example data, not your records. Saving or sharing passes the chosen file to the selected operating-system file location or recipient. File providers and cloud destinations may process it outside the app. Copying a set writes its names, conditions and values to the system clipboard, whose sharing behavior depends on your device settings."
+            "Import reads a selected file, pasted text or JSON from an HTTPS URL. When you request a URL import or check for updates, the specified server and any HTTPS redirect destinations may log your IP address and the path and query they receive. These requests retrieve JSON without uploading your saved equipment or sets. Use trusted URLs without credentials or secret tokens. After you confirm a URL import, the app stores the source URL and import time locally for that game. You can unregister the source without deleting the game. JSON exports exclude the source URL. Catalog export excludes owned quantities, saved sets and metadata at every level, but still includes catalog names, tags, definitions and item values; review these before sharing. Personal backups retain metadata, ownership and saved sets, and can include information you entered yourself. Purchase entitlement records are not included in either export. Sample JSON contains fictional example data, not your records. Saving or sharing passes the chosen file to the selected operating-system file location or recipient. File providers and cloud destinations may process it outside the app. Copying a set writes its names, conditions and values to the system clipboard, whose sharing behavior depends on your device settings."
           ],
           [
             "Pro purchases and local entitlement records",
@@ -418,7 +419,7 @@
           ],
           [
             "JSONの取り込み・書き出しとクリップボード",
-            "取り込みでは選択したJSONファイルを読み、内容をアプリ内に保存します。カタログ共有では所持数・保存セットと、すべての階層のmetadataを除外しますが、名称・タグ・定義・アイテムの値は含むため、共有前にご確認ください。個人バックアップにはmetadata・所持情報・保存セットを保持し、ご自身が入力した情報も含まれます。どちらの書き出しにも購入権利の記録は含めません。サンプルJSONは架空の例で、ご自身の記録を含みません。保存・共有では選択したファイルをOSの保存先や送信先へ渡します。ファイル提供元やクラウド保存先ではアプリ外の処理が行われる場合があります。セットのコピーでは名称・条件・数値をOSのクリップボードへ書き込み、端末設定によっては端末間で共有されることがあります。"
+            "ファイル、貼り付けたテキスト、HTTPSのURLからJSONを取り込めます。URLからの取得や更新確認を実行すると、指定先やHTTPSでの転送先のサーバーに、IPアドレスや各サーバーが受け取ったパス・クエリが記録される場合があります。この取得処理で端末内の装備や保存セットをアップロードすることはありません。信頼できる取得元を選び、認証情報や秘密のトークンを含むURLは使用しないでください。取り込みを確定すると、取得元URLと取り込み日時をゲームごとに端末内に保存します。「登録を解除」でゲームを残して取得元情報を削除できます。取得元URLは書き出すJSONに含めません。カタログ共有では所持数・保存セットと、すべての階層のmetadataを除外しますが、名称・タグ・定義・アイテムの値は含むため、共有前にご確認ください。個人バックアップにはmetadata・所持情報・保存セットを保持し、ご自身が入力した情報も含まれます。どちらの書き出しにも購入権利の記録は含めません。サンプルJSONは架空の例で、ご自身の記録を含みません。保存・共有では選択したファイルをOSの保存先や送信先へ渡します。ファイル提供元やクラウド保存先ではアプリ外の処理が行われる場合があります。セットのコピーでは名称・条件・数値をOSのクリップボードへ書き込み、端末設定によっては端末間で共有されることがあります。"
           ],
           [
             "Pro購入と端末内の権利情報",

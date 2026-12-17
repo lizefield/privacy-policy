@@ -2,6 +2,47 @@
   "contact": "https://lizefield.github.io/privacy-policy/contact/",
   "apps": [
     {
+      "slug": "minucue",
+      "name": "MinuCue",
+      "ios_bundle": "com.lizefield.minucue",
+      "inquiry_category": "general",
+      "updated_date": "2026-12-17",
+      "alias": {
+        "en": "",
+        "ja": ""
+      },
+      "sections": {
+        "en": [
+          [
+            "Music library and Apple Music",
+            "MinuCue uses your music library with your permission to display playlists, select songs that fit your chosen listening time, and play them. MinuCue uses Apple’s MusicKit to access the library and play music. Apple handles its services under the Apple Privacy Policy."
+          ],
+          [
+            "Local storage and deletion",
+            "MinuCue stores your saved playback settings on your iPhone, including the selected playlist and listening time. You can delete saved settings from the app’s home screen or remove locally stored app data by deleting the app. You can revoke music library access in your iPhone settings. When in use, the Live Activity displays playback status and remaining time using data updated on your device."
+          ],
+          [
+            "Privacy and diagnostic reports",
+            "MinuCue does not require a separate account, use third-party analytics SDKs, or automatically send your library, playback history, or saved settings to the developer. If you choose to share a diagnostic report, the iOS share sheet sends it to the destination you select. The report can contain the event time, app and iOS versions, playback state, queue size, and error codes. It excludes song and playlist names, playlist identifiers, and account information."
+          ]
+        ],
+        "ja": [
+          [
+            "ミュージックライブラリとApple Music",
+            "MinuCueは、利用者の許可を得てミュージックライブラリにアクセスし、プレイリストの表示、指定時間に合わせた選曲、再生に利用します。ライブラリへのアクセスと再生にはAppleのMusicKitを使用します。Appleのサービスにおける情報の取り扱いは、Appleのプライバシーポリシーをご覧ください。"
+          ],
+          [
+            "端末内の保存と削除",
+            "保存した再生設定には選択したプレイリストと再生時間が含まれ、iPhone内に保存されます。設定はアプリのホーム画面から削除できます。アプリを削除すると、端末内のアプリデータも削除されます。ライブラリへのアクセス許可はiPhoneの設定から取り消せます。ライブアクティビティを利用する場合、再生状態と残り時間を端末内で更新します。"
+          ],
+          [
+            "情報の取り扱いと診断情報の共有",
+            "MinuCue専用のアカウント登録は不要です。外部の分析SDKは使用せず、ライブラリ、再生履歴、再生設定を開発者へ自動送信することはありません。診断情報の共有を選ぶと、iOSの共有シートで選択した宛先に送信されます。診断情報には発生時刻、アプリとiOSのバージョン、再生状態、キューの曲数、エラーコードが含まれることがあります。曲名、プレイリスト名やID、アカウント情報は含まれません。"
+          ]
+        ]
+      }
+    },
+    {
       "slug": "voluclip",
       "name": "VoluClip",
       "package": "com.lizefield.voluclip",

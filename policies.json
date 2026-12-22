@@ -893,6 +893,47 @@
       },
       "hub_only_navigation": true,
       "updated_date": "2026-12-11"
+    },
+    {
+      "slug": "roomblend",
+      "name": "RoomBlend",
+      "ios_bundle": "com.lizefield.roomblend",
+      "inquiry_category": "general",
+      "updated_date": "2026-12-22",
+      "alias": {
+        "en": "Android: com.lizefield.roomblend",
+        "ja": "Android: com.lizefield.roomblend"
+      },
+      "sections": {
+        "en": [
+          [
+            "Microphone and recordings",
+            "RoomBlend uses the microphone with your permission. Sound measurement analyzes audio on the device without saving the raw audio. In rehearsal review, recordings you start can continue in the background. Recordings, marks and analysis results are stored locally. You can delete saved recordings in the app. Obtain permission from everyone present before recording."
+          ],
+          [
+            "Nearby devices",
+            "When you connect devices for a group measurement, RoomBlend uses Bluetooth to exchange session information and calculated sound measurements with participants. It does not send rehearsal recordings over this connection. You can measure on one device without joining a group."
+          ],
+          [
+            "Data controls",
+            "RoomBlend does not require an account or upload your recordings to the developer. You can revoke microphone and nearby device permissions in system settings."
+          ]
+        ],
+        "ja": [
+          [
+            "マイクと録音",
+            "RoomBlendは許可を得てマイクを使用します。音場測定では音声を端末内で解析し、生音声を保存しません。リハーサルの振り返りでは、開始した録音はバックグラウンドでも継続できます。録音、マーク、解析結果は端末に保存されます。保存した録音はアプリ内で削除できます。録音前に参加者全員の同意を得てください。"
+          ],
+          [
+            "付近の端末",
+            "複数台で測定する場合、Bluetoothで参加端末とセッション情報や音の測定結果をやり取りします。この接続でリハーサル録音を送信することはありません。グループに参加せず1台でも測定できます。"
+          ],
+          [
+            "データの管理",
+            "アカウント登録は不要です。録音を開発者にアップロードしません。マイクや付近の端末に関する権限は端末の設定から取り消せます。"
+          ]
+        ]
+      }
     }
   ],
   "common": {

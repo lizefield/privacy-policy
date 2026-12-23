@@ -2,6 +2,48 @@
   "contact": "https://lizefield.github.io/privacy-policy/contact/",
   "apps": [
     {
+      "slug": "piyo-track",
+      "name": "Piyo Track",
+      "macos_bundle": "com.lizefield.PiyoTrack",
+      "inquiry_category": "general",
+      "updated_date": "2026-12-23",
+      "alias": {
+        "en": "",
+        "ja": ""
+      },
+      "sections": {
+        "en": [
+          [
+            "Projects on your Mac",
+            "Piyo Track stores project names, goals, notes, optional GitHub repository URLs, stages, activity dates, your next action and settings on your Mac. No account is required. The app does not send these records to the developer, use advertising or analytics SDKs, or track you across apps."
+          ],
+          [
+            "Files and backups",
+            "You can edit or delete projects in the app. Earlier records may remain in local recovery backups. JSON exports include project details such as notes and URLs. You choose the destination and manage exported copies separately, including any copies synced by your storage provider."
+          ],
+          [
+            "Piyo Launcher and support",
+            "Piyo Launcher uses a local shared app group for app registration and shortcut settings. Project notes are not needed for this feature. For support, choose General / Another app in the contact form and mention Piyo Track. Do not include private project data."
+          ]
+        ],
+        "ja": [
+          [
+            "Mac上のプロジェクト情報",
+            "Piyo Trackは、プロジェクト名、目標、一言、任意のGitHubリポジトリURL、工程、活動日、次にやること、設定をMac内に保存します。アカウント登録は不要です。アプリはこれらの記録を開発者に送信しません。広告・解析SDKを使用せず、アプリを横断した追跡も行いません。"
+          ],
+          [
+            "ファイルとバックアップ",
+            "プロジェクトはアプリ内で編集・削除できます。以前の記録が復元用のローカルバックアップに残る場合があります。書き出したJSONには一言やURLなどのプロジェクト情報が含まれます。保存先は利用者が選びます。ストレージサービスが同期したコピーも含め、書き出したファイルは別途管理してください。"
+          ],
+          [
+            "Piyo Launcherとお問い合わせ",
+            "Piyo Launcherはアプリの登録やショートカット設定にMac内の共有アプリグループを使用します。この機能にプロジェクトの一言は必要ありません。お問い合わせはフォームの「共通・その他のアプリ」を選び、Piyo Trackと明記してください。非公開のプロジェクト情報は記載しないでください。"
+          ]
+        ]
+      },
+      "hub_only_navigation": true
+    },
+    {
       "slug": "minucue",
       "name": "MinuCue",
       "ios_bundle": "com.lizefield.minucue",
